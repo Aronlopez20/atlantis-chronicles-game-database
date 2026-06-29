@@ -1,0 +1,895 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{722EEED5-4443-44A1-931F-2D1CFC56848D}|CapaPresentacion\\CapaPresentacion.csproj|C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\capapresentacion\\frmauditoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{722EEED5-4443-44A1-931F-2D1CFC56848D}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\frmauditoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{722EEED5-4443-44A1-931F-2D1CFC56848D}|CapaPresentacion\\CapaPresentacion.csproj|C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\capapresentacion\\frmauditoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{722EEED5-4443-44A1-931F-2D1CFC56848D}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\frmauditoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{722EEED5-4443-44A1-931F-2D1CFC56848D}|CapaPresentacion\\CapaPresentacion.csproj|C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\capapresentacion\\frmdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{722EEED5-4443-44A1-931F-2D1CFC56848D}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\frmdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{722EEED5-4443-44A1-931F-2D1CFC56848D}|CapaPresentacion\\CapaPresentacion.csproj|C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\capapresentacion\\frmobjetos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{722EEED5-4443-44A1-931F-2D1CFC56848D}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\frmobjetos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{722EEED5-4443-44A1-931F-2D1CFC56848D}|CapaPresentacion\\CapaPresentacion.csproj|C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\capapresentacion\\frmobjetos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{722EEED5-4443-44A1-931F-2D1CFC56848D}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\frmobjetos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{722EEED5-4443-44A1-931F-2D1CFC56848D}|CapaPresentacion\\CapaPresentacion.csproj|C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\capapresentacion\\frmdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{722EEED5-4443-44A1-931F-2D1CFC56848D}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\frmdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{722EEED5-4443-44A1-931F-2D1CFC56848D}|CapaPresentacion\\CapaPresentacion.csproj|C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\capapresentacion\\frminventario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{722EEED5-4443-44A1-931F-2D1CFC56848D}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\frminventario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{722EEED5-4443-44A1-931F-2D1CFC56848D}|CapaPresentacion\\CapaPresentacion.csproj|C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\capapresentacion\\frminventario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{722EEED5-4443-44A1-931F-2D1CFC56848D}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\frminventario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{722EEED5-4443-44A1-931F-2D1CFC56848D}|CapaPresentacion\\CapaPresentacion.csproj|C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\capapresentacion\\frmmisiones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{722EEED5-4443-44A1-931F-2D1CFC56848D}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\frmmisiones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{722EEED5-4443-44A1-931F-2D1CFC56848D}|CapaPresentacion\\CapaPresentacion.csproj|C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\capapresentacion\\frmmisiones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{722EEED5-4443-44A1-931F-2D1CFC56848D}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\frmmisiones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{722EEED5-4443-44A1-931F-2D1CFC56848D}|CapaPresentacion\\CapaPresentacion.csproj|C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\capapresentacion\\frmexpediciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{722EEED5-4443-44A1-931F-2D1CFC56848D}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\frmexpediciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{722EEED5-4443-44A1-931F-2D1CFC56848D}|CapaPresentacion\\CapaPresentacion.csproj|C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\capapresentacion\\frmexpediciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{722EEED5-4443-44A1-931F-2D1CFC56848D}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\frmexpediciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{722EEED5-4443-44A1-931F-2D1CFC56848D}|CapaPresentacion\\CapaPresentacion.csproj|c:\\users\\aron6\\source\\repos\\atlantischroniclesapp\\capapresentacion\\frmgestionjugadores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{722EEED5-4443-44A1-931F-2D1CFC56848D}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\frmgestionjugadores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{722EEED5-4443-44A1-931F-2D1CFC56848D}|CapaPresentacion\\CapaPresentacion.csproj|C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\capapresentacion\\frmgestionusuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{722EEED5-4443-44A1-931F-2D1CFC56848D}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\frmgestionusuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{722EEED5-4443-44A1-931F-2D1CFC56848D}|CapaPresentacion\\CapaPresentacion.csproj|C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\capapresentacion\\frmgestionusuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{722EEED5-4443-44A1-931F-2D1CFC56848D}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\frmgestionusuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{722EEED5-4443-44A1-931F-2D1CFC56848D}|CapaPresentacion\\CapaPresentacion.csproj|C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\capapresentacion\\frmmundo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{722EEED5-4443-44A1-931F-2D1CFC56848D}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\frmmundo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{722EEED5-4443-44A1-931F-2D1CFC56848D}|CapaPresentacion\\CapaPresentacion.csproj|C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\capapresentacion\\frmmundo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{722EEED5-4443-44A1-931F-2D1CFC56848D}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\frmmundo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{722EEED5-4443-44A1-931F-2D1CFC56848D}|CapaPresentacion\\CapaPresentacion.csproj|C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\capapresentacion\\frmgestionjugadores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{722EEED5-4443-44A1-931F-2D1CFC56848D}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\frmgestionjugadores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{722EEED5-4443-44A1-931F-2D1CFC56848D}|CapaPresentacion\\CapaPresentacion.csproj|C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\capapresentacion\\formulariologin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{722EEED5-4443-44A1-931F-2D1CFC56848D}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\formulariologin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{722EEED5-4443-44A1-931F-2D1CFC56848D}|CapaPresentacion\\CapaPresentacion.csproj|C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\capapresentacion\\formulariologin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{722EEED5-4443-44A1-931F-2D1CFC56848D}|CapaPresentacion\\CapaPresentacion.csproj|solutionrelative:capapresentacion\\formulariologin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A9A968B-4703-4C47-9A8F-04FB1E9575D8}|CapaNegocio\\CapaNegocio.csproj|C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\capanegocio\\nauditoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A9A968B-4703-4C47-9A8F-04FB1E9575D8}|CapaNegocio\\CapaNegocio.csproj|solutionrelative:capanegocio\\nauditoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A9A968B-4703-4C47-9A8F-04FB1E9575D8}|CapaNegocio\\CapaNegocio.csproj|C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\capanegocio\\ninventario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A9A968B-4703-4C47-9A8F-04FB1E9575D8}|CapaNegocio\\CapaNegocio.csproj|solutionrelative:capanegocio\\ninventario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A9A968B-4703-4C47-9A8F-04FB1E9575D8}|CapaNegocio\\CapaNegocio.csproj|C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\capanegocio\\nexpedicion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A9A968B-4703-4C47-9A8F-04FB1E9575D8}|CapaNegocio\\CapaNegocio.csproj|solutionrelative:capanegocio\\nexpedicion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A9A968B-4703-4C47-9A8F-04FB1E9575D8}|CapaNegocio\\CapaNegocio.csproj|C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\capanegocio\\njugador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A9A968B-4703-4C47-9A8F-04FB1E9575D8}|CapaNegocio\\CapaNegocio.csproj|solutionrelative:capanegocio\\njugador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A9A968B-4703-4C47-9A8F-04FB1E9575D8}|CapaNegocio\\CapaNegocio.csproj|C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\capanegocio\\nmision.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A9A968B-4703-4C47-9A8F-04FB1E9575D8}|CapaNegocio\\CapaNegocio.csproj|solutionrelative:capanegocio\\nmision.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A9A968B-4703-4C47-9A8F-04FB1E9575D8}|CapaNegocio\\CapaNegocio.csproj|C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\capanegocio\\nobjetos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A9A968B-4703-4C47-9A8F-04FB1E9575D8}|CapaNegocio\\CapaNegocio.csproj|solutionrelative:capanegocio\\nobjetos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A9A968B-4703-4C47-9A8F-04FB1E9575D8}|CapaNegocio\\CapaNegocio.csproj|C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\capanegocio\\nmundo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A9A968B-4703-4C47-9A8F-04FB1E9575D8}|CapaNegocio\\CapaNegocio.csproj|solutionrelative:capanegocio\\nmundo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A9A968B-4703-4C47-9A8F-04FB1E9575D8}|CapaNegocio\\CapaNegocio.csproj|C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\capanegocio\\servicioautenticacionusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A9A968B-4703-4C47-9A8F-04FB1E9575D8}|CapaNegocio\\CapaNegocio.csproj|solutionrelative:capanegocio\\servicioautenticacionusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A9A968B-4703-4C47-9A8F-04FB1E9575D8}|CapaNegocio\\CapaNegocio.csproj|C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\capanegocio\\nusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A9A968B-4703-4C47-9A8F-04FB1E9575D8}|CapaNegocio\\CapaNegocio.csproj|solutionrelative:capanegocio\\nusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECB5A7D1-2092-49C2-A5EF-61AEB88C8608}|CapaDatos\\CapaDatos.csproj|C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\capadatos\\accesodatosusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECB5A7D1-2092-49C2-A5EF-61AEB88C8608}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\accesodatosusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECB5A7D1-2092-49C2-A5EF-61AEB88C8608}|CapaDatos\\CapaDatos.csproj|C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\capadatos\\cd_conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECB5A7D1-2092-49C2-A5EF-61AEB88C8608}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\cd_conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECB5A7D1-2092-49C2-A5EF-61AEB88C8608}|CapaDatos\\CapaDatos.csproj|C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\capadatos\\dauditoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECB5A7D1-2092-49C2-A5EF-61AEB88C8608}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\dauditoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECB5A7D1-2092-49C2-A5EF-61AEB88C8608}|CapaDatos\\CapaDatos.csproj|C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\capadatos\\dexpedicion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECB5A7D1-2092-49C2-A5EF-61AEB88C8608}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\dexpedicion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECB5A7D1-2092-49C2-A5EF-61AEB88C8608}|CapaDatos\\CapaDatos.csproj|C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\capadatos\\dinventario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECB5A7D1-2092-49C2-A5EF-61AEB88C8608}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\dinventario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECB5A7D1-2092-49C2-A5EF-61AEB88C8608}|CapaDatos\\CapaDatos.csproj|C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\capadatos\\djugador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECB5A7D1-2092-49C2-A5EF-61AEB88C8608}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\djugador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECB5A7D1-2092-49C2-A5EF-61AEB88C8608}|CapaDatos\\CapaDatos.csproj|C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\capadatos\\dmision.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECB5A7D1-2092-49C2-A5EF-61AEB88C8608}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\dmision.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECB5A7D1-2092-49C2-A5EF-61AEB88C8608}|CapaDatos\\CapaDatos.csproj|C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\capadatos\\dmundo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECB5A7D1-2092-49C2-A5EF-61AEB88C8608}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\dmundo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECB5A7D1-2092-49C2-A5EF-61AEB88C8608}|CapaDatos\\CapaDatos.csproj|C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\capadatos\\dobjetos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECB5A7D1-2092-49C2-A5EF-61AEB88C8608}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\dobjetos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECB5A7D1-2092-49C2-A5EF-61AEB88C8608}|CapaDatos\\CapaDatos.csproj|C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\capadatos\\dusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECB5A7D1-2092-49C2-A5EF-61AEB88C8608}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\dusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68696DC6-1506-43E1-B755-25CA2EE13E6D}|CapaEntidades\\CapaEntidades.csproj|C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\capaentidades\\sesionactual.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68696DC6-1506-43E1-B755-25CA2EE13E6D}|CapaEntidades\\CapaEntidades.csproj|solutionrelative:capaentidades\\sesionactual.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68696DC6-1506-43E1-B755-25CA2EE13E6D}|CapaEntidades\\CapaEntidades.csproj|C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\capaentidades\\eusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68696DC6-1506-43E1-B755-25CA2EE13E6D}|CapaEntidades\\CapaEntidades.csproj|solutionrelative:capaentidades\\eusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68696DC6-1506-43E1-B755-25CA2EE13E6D}|CapaEntidades\\CapaEntidades.csproj|C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\capaentidades\\emision.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68696DC6-1506-43E1-B755-25CA2EE13E6D}|CapaEntidades\\CapaEntidades.csproj|solutionrelative:capaentidades\\emision.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68696DC6-1506-43E1-B755-25CA2EE13E6D}|CapaEntidades\\CapaEntidades.csproj|C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\capaentidades\\ejugadormision.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68696DC6-1506-43E1-B755-25CA2EE13E6D}|CapaEntidades\\CapaEntidades.csproj|solutionrelative:capaentidades\\ejugadormision.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68696DC6-1506-43E1-B755-25CA2EE13E6D}|CapaEntidades\\CapaEntidades.csproj|C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\capaentidades\\ejugadorexpedicion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68696DC6-1506-43E1-B755-25CA2EE13E6D}|CapaEntidades\\CapaEntidades.csproj|solutionrelative:capaentidades\\ejugadorexpedicion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68696DC6-1506-43E1-B755-25CA2EE13E6D}|CapaEntidades\\CapaEntidades.csproj|C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\capaentidades\\ejugador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68696DC6-1506-43E1-B755-25CA2EE13E6D}|CapaEntidades\\CapaEntidades.csproj|solutionrelative:capaentidades\\ejugador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68696DC6-1506-43E1-B755-25CA2EE13E6D}|CapaEntidades\\CapaEntidades.csproj|C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\capaentidades\\einventario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68696DC6-1506-43E1-B755-25CA2EE13E6D}|CapaEntidades\\CapaEntidades.csproj|solutionrelative:capaentidades\\einventario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68696DC6-1506-43E1-B755-25CA2EE13E6D}|CapaEntidades\\CapaEntidades.csproj|C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\capaentidades\\eexpedicion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68696DC6-1506-43E1-B755-25CA2EE13E6D}|CapaEntidades\\CapaEntidades.csproj|solutionrelative:capaentidades\\eexpedicion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68696DC6-1506-43E1-B755-25CA2EE13E6D}|CapaEntidades\\CapaEntidades.csproj|C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\capaentidades\\eevento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68696DC6-1506-43E1-B755-25CA2EE13E6D}|CapaEntidades\\CapaEntidades.csproj|solutionrelative:capaentidades\\eevento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68696DC6-1506-43E1-B755-25CA2EE13E6D}|CapaEntidades\\CapaEntidades.csproj|C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\capaentidades\\ecristal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68696DC6-1506-43E1-B755-25CA2EE13E6D}|CapaEntidades\\CapaEntidades.csproj|solutionrelative:capaentidades\\ecristal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68696DC6-1506-43E1-B755-25CA2EE13E6D}|CapaEntidades\\CapaEntidades.csproj|C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\capaentidades\\eciudad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68696DC6-1506-43E1-B755-25CA2EE13E6D}|CapaEntidades\\CapaEntidades.csproj|solutionrelative:capaentidades\\eciudad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68696DC6-1506-43E1-B755-25CA2EE13E6D}|CapaEntidades\\CapaEntidades.csproj|C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\capaentidades\\eauditoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68696DC6-1506-43E1-B755-25CA2EE13E6D}|CapaEntidades\\CapaEntidades.csproj|solutionrelative:capaentidades\\eauditoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68696DC6-1506-43E1-B755-25CA2EE13E6D}|CapaEntidades\\CapaEntidades.csproj|C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\capaentidades\\eartefacto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68696DC6-1506-43E1-B755-25CA2EE13E6D}|CapaEntidades\\CapaEntidades.csproj|solutionrelative:capaentidades\\eartefacto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68696DC6-1506-43E1-B755-25CA2EE13E6D}|CapaEntidades\\CapaEntidades.csproj|C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\capaentidades\\eguardian.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68696DC6-1506-43E1-B755-25CA2EE13E6D}|CapaEntidades\\CapaEntidades.csproj|solutionrelative:capaentidades\\eguardian.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{873151d0-cf2e-48cc-b4bf-ad0394f6a3c3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FrmObjetos.cs",
+              "DocumentMoniker": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaPresentacion\\FrmObjetos.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\FrmObjetos.cs",
+              "ToolTip": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaPresentacion\\FrmObjetos.cs",
+              "RelativeToolTip": "CapaPresentacion\\FrmObjetos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T07:58:03.259Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FrmDashboard.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaPresentacion\\FrmDashboard.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\FrmDashboard.cs",
+              "ToolTip": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaPresentacion\\FrmDashboard.cs [Dise\u00F1o]",
+              "RelativeToolTip": "CapaPresentacion\\FrmDashboard.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T10:00:27.972Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FrmDashboard.cs",
+              "DocumentMoniker": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaPresentacion\\FrmDashboard.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\FrmDashboard.cs",
+              "ToolTip": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaPresentacion\\FrmDashboard.cs",
+              "RelativeToolTip": "CapaPresentacion\\FrmDashboard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T10:12:48.075Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FrmAuditoria.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaPresentacion\\FrmAuditoria.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\FrmAuditoria.cs",
+              "ToolTip": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaPresentacion\\FrmAuditoria.cs [Dise\u00F1o]",
+              "RelativeToolTip": "CapaPresentacion\\FrmAuditoria.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T08:23:58.26Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmAuditoria.cs",
+              "DocumentMoniker": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaPresentacion\\FrmAuditoria.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\FrmAuditoria.cs",
+              "ToolTip": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaPresentacion\\FrmAuditoria.cs",
+              "RelativeToolTip": "CapaPresentacion\\FrmAuditoria.cs",
+              "ViewState": "AgIAAFABAAAAAAAAAAAAAF8BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T08:36:28.769Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FrmObjetos.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaPresentacion\\FrmObjetos.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\FrmObjetos.cs",
+              "ToolTip": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaPresentacion\\FrmObjetos.cs [Dise\u00F1o]",
+              "RelativeToolTip": "CapaPresentacion\\FrmObjetos.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T06:51:36.359Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FrmInventario.cs",
+              "DocumentMoniker": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaPresentacion\\FrmInventario.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\FrmInventario.cs",
+              "ToolTip": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaPresentacion\\FrmInventario.cs",
+              "RelativeToolTip": "CapaPresentacion\\FrmInventario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T06:24:33.165Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FrmInventario.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaPresentacion\\FrmInventario.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\FrmInventario.cs",
+              "ToolTip": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaPresentacion\\FrmInventario.cs [Dise\u00F1o]",
+              "RelativeToolTip": "CapaPresentacion\\FrmInventario.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T06:18:37.85Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FrmMisiones.cs",
+              "DocumentMoniker": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaPresentacion\\FrmMisiones.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\FrmMisiones.cs",
+              "ToolTip": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaPresentacion\\FrmMisiones.cs",
+              "RelativeToolTip": "CapaPresentacion\\FrmMisiones.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T05:47:40.346Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FrmMisiones.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaPresentacion\\FrmMisiones.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\FrmMisiones.cs",
+              "ToolTip": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaPresentacion\\FrmMisiones.cs [Dise\u00F1o]",
+              "RelativeToolTip": "CapaPresentacion\\FrmMisiones.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T04:46:15.659Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FrmExpediciones.cs",
+              "DocumentMoniker": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaPresentacion\\FrmExpediciones.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\FrmExpediciones.cs",
+              "ToolTip": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaPresentacion\\FrmExpediciones.cs",
+              "RelativeToolTip": "CapaPresentacion\\FrmExpediciones.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T04:23:44.791Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FrmExpediciones.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaPresentacion\\FrmExpediciones.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\FrmExpediciones.cs",
+              "ToolTip": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaPresentacion\\FrmExpediciones.cs [Dise\u00F1o]",
+              "RelativeToolTip": "CapaPresentacion\\FrmExpediciones.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T03:50:07.084Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FrmGestionJugadores.cs",
+              "DocumentMoniker": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaPresentacion\\FrmGestionJugadores.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\FrmGestionJugadores.cs",
+              "ToolTip": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaPresentacion\\FrmGestionJugadores.cs",
+              "RelativeToolTip": "CapaPresentacion\\FrmGestionJugadores.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAgwBcAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T05:52:05.1Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "FrmGestionUsuarios.cs",
+              "DocumentMoniker": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaPresentacion\\FrmGestionUsuarios.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\FrmGestionUsuarios.cs",
+              "ToolTip": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaPresentacion\\FrmGestionUsuarios.cs",
+              "RelativeToolTip": "CapaPresentacion\\FrmGestionUsuarios.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T05:03:27.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FrmGestionUsuarios.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaPresentacion\\FrmGestionUsuarios.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\FrmGestionUsuarios.cs",
+              "ToolTip": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaPresentacion\\FrmGestionUsuarios.cs [Dise\u00F1o]",
+              "RelativeToolTip": "CapaPresentacion\\FrmGestionUsuarios.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T04:53:50.828Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "FrmMundo.cs",
+              "DocumentMoniker": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaPresentacion\\FrmMundo.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\FrmMundo.cs",
+              "ToolTip": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaPresentacion\\FrmMundo.cs",
+              "RelativeToolTip": "CapaPresentacion\\FrmMundo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T03:26:29.709Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "FrmMundo.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaPresentacion\\FrmMundo.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\FrmMundo.cs",
+              "ToolTip": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaPresentacion\\FrmMundo.cs [Dise\u00F1o]",
+              "RelativeToolTip": "CapaPresentacion\\FrmMundo.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T06:12:25.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FrmGestionJugadores.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaPresentacion\\FrmGestionJugadores.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\FrmGestionJugadores.cs",
+              "ToolTip": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaPresentacion\\FrmGestionJugadores.cs [Dise\u00F1o]",
+              "RelativeToolTip": "CapaPresentacion\\FrmGestionJugadores.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T05:21:11.524Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "FormularioLogin.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaPresentacion\\FormularioLogin.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\FormularioLogin.cs",
+              "ToolTip": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaPresentacion\\FormularioLogin.cs [Dise\u00F1o]",
+              "RelativeToolTip": "CapaPresentacion\\FormularioLogin.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T16:13:51.963Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "FormularioLogin.cs",
+              "DocumentMoniker": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaPresentacion\\FormularioLogin.cs",
+              "RelativeDocumentMoniker": "CapaPresentacion\\FormularioLogin.cs",
+              "ToolTip": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaPresentacion\\FormularioLogin.cs",
+              "RelativeToolTip": "CapaPresentacion\\FormularioLogin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T16:36:05.612Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "NMision.cs",
+              "DocumentMoniker": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaNegocio\\NMision.cs",
+              "RelativeDocumentMoniker": "CapaNegocio\\NMision.cs",
+              "ToolTip": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaNegocio\\NMision.cs",
+              "RelativeToolTip": "CapaNegocio\\NMision.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAcwEUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T04:45:48.392Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "NJugador.cs",
+              "DocumentMoniker": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaNegocio\\NJugador.cs",
+              "RelativeDocumentMoniker": "CapaNegocio\\NJugador.cs",
+              "ToolTip": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaNegocio\\NJugador.cs",
+              "RelativeToolTip": "CapaNegocio\\NJugador.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T05:20:18.148Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "NAuditoria.cs",
+              "DocumentMoniker": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaNegocio\\NAuditoria.cs",
+              "RelativeDocumentMoniker": "CapaNegocio\\NAuditoria.cs",
+              "ToolTip": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaNegocio\\NAuditoria.cs",
+              "RelativeToolTip": "CapaNegocio\\NAuditoria.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwCMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T08:21:13.824Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "NInventario.cs",
+              "DocumentMoniker": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaNegocio\\NInventario.cs",
+              "RelativeDocumentMoniker": "CapaNegocio\\NInventario.cs",
+              "ToolTip": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaNegocio\\NInventario.cs",
+              "RelativeToolTip": "CapaNegocio\\NInventario.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAD4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T06:11:56.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "NExpedicion.cs",
+              "DocumentMoniker": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaNegocio\\NExpedicion.cs",
+              "RelativeDocumentMoniker": "CapaNegocio\\NExpedicion.cs",
+              "ToolTip": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaNegocio\\NExpedicion.cs",
+              "RelativeToolTip": "CapaNegocio\\NExpedicion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T03:47:52.506Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "NObjetos.cs",
+              "DocumentMoniker": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaNegocio\\NObjetos.cs",
+              "RelativeDocumentMoniker": "CapaNegocio\\NObjetos.cs",
+              "ToolTip": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaNegocio\\NObjetos.cs",
+              "RelativeToolTip": "CapaNegocio\\NObjetos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T06:46:06.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "NMundo.cs",
+              "DocumentMoniker": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaNegocio\\NMundo.cs",
+              "RelativeDocumentMoniker": "CapaNegocio\\NMundo.cs",
+              "ToolTip": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaNegocio\\NMundo.cs",
+              "RelativeToolTip": "CapaNegocio\\NMundo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T06:10:55.482Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ServicioAutenticacionUsuario.cs",
+              "DocumentMoniker": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaNegocio\\ServicioAutenticacionUsuario.cs",
+              "RelativeDocumentMoniker": "CapaNegocio\\ServicioAutenticacionUsuario.cs",
+              "ToolTip": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaNegocio\\ServicioAutenticacionUsuario.cs",
+              "RelativeToolTip": "CapaNegocio\\ServicioAutenticacionUsuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T16:28:52.587Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "NUsuario.cs",
+              "DocumentMoniker": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaNegocio\\NUsuario.cs",
+              "RelativeDocumentMoniker": "CapaNegocio\\NUsuario.cs",
+              "ToolTip": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaNegocio\\NUsuario.cs",
+              "RelativeToolTip": "CapaNegocio\\NUsuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T04:44:20.805Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "DJugador.cs",
+              "DocumentMoniker": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaDatos\\DJugador.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\DJugador.cs",
+              "ToolTip": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaDatos\\DJugador.cs",
+              "RelativeToolTip": "CapaDatos\\DJugador.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T05:19:46.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "DInventario.cs",
+              "DocumentMoniker": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaDatos\\DInventario.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\DInventario.cs",
+              "ToolTip": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaDatos\\DInventario.cs",
+              "RelativeToolTip": "CapaDatos\\DInventario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T06:11:19.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "AccesoDatosUsuario.cs",
+              "DocumentMoniker": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaDatos\\AccesoDatosUsuario.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\AccesoDatosUsuario.cs",
+              "ToolTip": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaDatos\\AccesoDatosUsuario.cs",
+              "RelativeToolTip": "CapaDatos\\AccesoDatosUsuario.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T04:33:12.815Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "CD_Conexion.cs",
+              "DocumentMoniker": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaDatos\\CD_Conexion.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\CD_Conexion.cs",
+              "ToolTip": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaDatos\\CD_Conexion.cs",
+              "RelativeToolTip": "CapaDatos\\CD_Conexion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T16:18:05.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "DAuditoria.cs",
+              "DocumentMoniker": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaDatos\\DAuditoria.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\DAuditoria.cs",
+              "ToolTip": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaDatos\\DAuditoria.cs",
+              "RelativeToolTip": "CapaDatos\\DAuditoria.cs",
+              "ViewState": "AgIAAMIAAAAAAAAAAAAAwNcAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T08:20:15.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "DExpedicion.cs",
+              "DocumentMoniker": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaDatos\\DExpedicion.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\DExpedicion.cs",
+              "ToolTip": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaDatos\\DExpedicion.cs",
+              "RelativeToolTip": "CapaDatos\\DExpedicion.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAkwN4AAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T03:46:56.681Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "DMision.cs",
+              "DocumentMoniker": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaDatos\\DMision.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\DMision.cs",
+              "ToolTip": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaDatos\\DMision.cs",
+              "RelativeToolTip": "CapaDatos\\DMision.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T04:45:05.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "DMundo.cs",
+              "DocumentMoniker": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaDatos\\DMundo.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\DMundo.cs",
+              "ToolTip": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaDatos\\DMundo.cs",
+              "RelativeToolTip": "CapaDatos\\DMundo.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAmwBYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T06:10:13.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "DObjetos.cs",
+              "DocumentMoniker": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaDatos\\DObjetos.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\DObjetos.cs",
+              "ToolTip": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaDatos\\DObjetos.cs",
+              "RelativeToolTip": "CapaDatos\\DObjetos.cs",
+              "ViewState": "AgIAAOQAAAAAAAAAAAAIwPYAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T06:45:08.986Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "DUsuario.cs",
+              "DocumentMoniker": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaDatos\\DUsuario.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\DUsuario.cs",
+              "ToolTip": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaDatos\\DUsuario.cs",
+              "RelativeToolTip": "CapaDatos\\DUsuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T04:43:41.543Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "SesionActual.cs",
+              "DocumentMoniker": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaEntidades\\SesionActual.cs",
+              "RelativeDocumentMoniker": "CapaEntidades\\SesionActual.cs",
+              "ToolTip": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaEntidades\\SesionActual.cs",
+              "RelativeToolTip": "CapaEntidades\\SesionActual.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACcAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T08:22:45.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "EUsuario.cs",
+              "DocumentMoniker": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaEntidades\\EUsuario.cs",
+              "RelativeDocumentMoniker": "CapaEntidades\\EUsuario.cs",
+              "ToolTip": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaEntidades\\EUsuario.cs",
+              "RelativeToolTip": "CapaEntidades\\EUsuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T04:43:20.306Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "EMision.cs",
+              "DocumentMoniker": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaEntidades\\EMision.cs",
+              "RelativeDocumentMoniker": "CapaEntidades\\EMision.cs",
+              "ToolTip": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaEntidades\\EMision.cs",
+              "RelativeToolTip": "CapaEntidades\\EMision.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T04:44:25.679Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "EJugadorMision.cs",
+              "DocumentMoniker": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaEntidades\\EJugadorMision.cs",
+              "RelativeDocumentMoniker": "CapaEntidades\\EJugadorMision.cs",
+              "ToolTip": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaEntidades\\EJugadorMision.cs",
+              "RelativeToolTip": "CapaEntidades\\EJugadorMision.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T04:44:46.232Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "EJugadorExpedicion.cs",
+              "DocumentMoniker": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaEntidades\\EJugadorExpedicion.cs",
+              "RelativeDocumentMoniker": "CapaEntidades\\EJugadorExpedicion.cs",
+              "ToolTip": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaEntidades\\EJugadorExpedicion.cs",
+              "RelativeToolTip": "CapaEntidades\\EJugadorExpedicion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T03:44:56.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "EJugador.cs",
+              "DocumentMoniker": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaEntidades\\EJugador.cs",
+              "RelativeDocumentMoniker": "CapaEntidades\\EJugador.cs",
+              "ToolTip": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaEntidades\\EJugador.cs",
+              "RelativeToolTip": "CapaEntidades\\EJugador.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T05:19:10.504Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "EInventario.cs",
+              "DocumentMoniker": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaEntidades\\EInventario.cs",
+              "RelativeDocumentMoniker": "CapaEntidades\\EInventario.cs",
+              "ToolTip": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaEntidades\\EInventario.cs",
+              "RelativeToolTip": "CapaEntidades\\EInventario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T06:10:50.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "EExpedicion.cs",
+              "DocumentMoniker": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaEntidades\\EExpedicion.cs",
+              "RelativeDocumentMoniker": "CapaEntidades\\EExpedicion.cs",
+              "ToolTip": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaEntidades\\EExpedicion.cs",
+              "RelativeToolTip": "CapaEntidades\\EExpedicion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T03:45:09.101Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "ECristal.cs",
+              "DocumentMoniker": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaEntidades\\ECristal.cs",
+              "RelativeDocumentMoniker": "CapaEntidades\\ECristal.cs",
+              "ToolTip": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaEntidades\\ECristal.cs",
+              "RelativeToolTip": "CapaEntidades\\ECristal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T06:44:36.203Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "ECiudad.cs",
+              "DocumentMoniker": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaEntidades\\ECiudad.cs",
+              "RelativeDocumentMoniker": "CapaEntidades\\ECiudad.cs",
+              "ToolTip": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaEntidades\\ECiudad.cs",
+              "RelativeToolTip": "CapaEntidades\\ECiudad.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T06:04:51.688Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "EAuditoria.cs",
+              "DocumentMoniker": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaEntidades\\EAuditoria.cs",
+              "RelativeDocumentMoniker": "CapaEntidades\\EAuditoria.cs",
+              "ToolTip": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaEntidades\\EAuditoria.cs",
+              "RelativeToolTip": "CapaEntidades\\EAuditoria.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T08:19:52.194Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "EArtefacto.cs",
+              "DocumentMoniker": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaEntidades\\EArtefacto.cs",
+              "RelativeDocumentMoniker": "CapaEntidades\\EArtefacto.cs",
+              "ToolTip": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaEntidades\\EArtefacto.cs",
+              "RelativeToolTip": "CapaEntidades\\EArtefacto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T06:44:52.506Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "EEvento.cs",
+              "DocumentMoniker": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaEntidades\\EEvento.cs",
+              "RelativeDocumentMoniker": "CapaEntidades\\EEvento.cs",
+              "ToolTip": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaEntidades\\EEvento.cs",
+              "RelativeToolTip": "CapaEntidades\\EEvento.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T06:05:30.078Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "EGuardian.cs",
+              "DocumentMoniker": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaEntidades\\EGuardian.cs",
+              "RelativeDocumentMoniker": "CapaEntidades\\EGuardian.cs",
+              "ToolTip": "C:\\Users\\aron6\\source\\repos\\AtlantisChroniclesApp\\CapaEntidades\\EGuardian.cs",
+              "RelativeToolTip": "CapaEntidades\\EGuardian.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T06:05:12.248Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
